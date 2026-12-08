@@ -6,6 +6,9 @@
 - [下载 Linux 最新版](https://cosbrowser.cloud.tencent.com/cosbrowser-latest-linux.zip)
 - [Android/iOS 客户端](https://sj.qq.com/myapp/detail.htm?apkName=com.qcloud.cos.client)
 
+## 2.13.2 - 2026-12-08
+  - 改进地域配置的获取方式
+
 ## 2.13.1 - 2026-08-28
   - 支持智能体存储桶
   - 改进下载超大文件体验
